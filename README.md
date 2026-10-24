@@ -1,7 +1,7 @@
 # ArmVirtPlatform
 
-ARM virtual platform for QEMU. Publishes the QEMU virt machine and its device nubs.
+QEMU virt platform expert.
 
-Current state: used by the offline QEMU kernel and GPU instruments.
+used by the offline QEMU kernel and GPU instruments.
 
-Linked into XNU by `unixnu build kernel`.
+Build and interface details: [documentation](https://unixnu.com/reference/components). Component sources and dependencies: [catalog](https://unixnu.com/reference/components).
